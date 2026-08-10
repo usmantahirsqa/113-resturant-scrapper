@@ -1,0 +1,32 @@
+{
+  "name": "restaurant-deals-sync",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Scrape 113 restaurant websites with Playwright, extract deals with Claude AI, and two-way sync to Supabase. Runs weekly via GitHub Actions.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "scrape": "tsx src/pipeline.ts",
+    "scrape:dry": "tsx src/pipeline.ts --dry-run",
+    "scrape:one": "tsx src/pipeline.ts --only",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "playwright:install": "playwright install --with-deps chromium"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.115.0",
+    "@supabase/supabase-js": "^2.45.0",
+    "dotenv": "^16.4.5",
+    "playwright": "^1.48.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

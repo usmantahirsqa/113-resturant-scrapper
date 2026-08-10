@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(claude-api)",
+      "Skill(claude-api:*)",
+      "Bash(npm --version)",
+      "Bash(npm view *)",
+      "Bash(cd \"/c/Users/LAPTOP MANDI/Downloads\" && ls -la BoldAI_ACR_Report_Template.docx 2>&1 | head -5)",
+      "Bash(pandoc -t markdown \"BoldAI_ACR_Report_Template.docx\")",
+      "Read(//c/Program Files/LibreOffice/program/**)",
+      "Read(//c/Program Files/**)",
+      "Read(//c/Users/LAPTOP MANDI/AppData/Local/**)"
+    ]
+  }
+}

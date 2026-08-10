@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Generated logs & reports (kept out of git; see logs/ reports/)
+logs/*
+!logs/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# Playwright
+playwright-report/
+test-results/
+/.cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/*
+!.vscode/extensions.json
